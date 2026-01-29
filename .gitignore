@@ -11,3 +11,5 @@ venv/
 
 frontend/
 assests/
+embeddings_output/
+sample_test_cases/
