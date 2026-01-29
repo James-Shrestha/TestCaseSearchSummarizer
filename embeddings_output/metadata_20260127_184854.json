@@ -1,0 +1,57 @@
+[
+  {
+    "id": 0,
+    "file_path": "sample_test_cases\\STORY-101_Login_Validation.txt",
+    "filename": "STORY-101_Login_Validation",
+    "metadata": {
+      "char_count": 388,
+      "word_count": 61,
+      "file_size_bytes": 405,
+      "modified_time": "2026-01-27T18:48:52.312246"
+    }
+  },
+  {
+    "id": 1,
+    "file_path": "sample_test_cases\\STORY-102_Password_Reset.txt",
+    "filename": "STORY-102_Password_Reset",
+    "metadata": {
+      "char_count": 501,
+      "word_count": 83,
+      "file_size_bytes": 521,
+      "modified_time": "2026-01-27T18:48:52.312246"
+    }
+  },
+  {
+    "id": 2,
+    "file_path": "sample_test_cases\\STORY-103_Shopping_Cart.txt",
+    "filename": "STORY-103_Shopping_Cart",
+    "metadata": {
+      "char_count": 459,
+      "word_count": 78,
+      "file_size_bytes": 479,
+      "modified_time": "2026-01-27T18:48:52.312246"
+    }
+  },
+  {
+    "id": 3,
+    "file_path": "sample_test_cases\\STORY-104_Payment_Processing.txt",
+    "filename": "STORY-104_Payment_Processing",
+    "metadata": {
+      "char_count": 448,
+      "word_count": 71,
+      "file_size_bytes": 467,
+      "modified_time": "2026-01-27T18:48:52.312246"
+    }
+  },
+  {
+    "id": 4,
+    "file_path": "sample_test_cases\\STORY-105_Search_Functionality.txt",
+    "filename": "STORY-105_Search_Functionality",
+    "metadata": {
+      "char_count": 426,
+      "word_count": 69,
+      "file_size_bytes": 444,
+      "modified_time": "2026-01-27T18:48:52.312246"
+    }
+  }
+]

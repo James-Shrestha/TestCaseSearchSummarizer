@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test Case Search</title>
+    <style>
+        body {
+            padding: 0;
+            margin: 0;
+        }
+        #chat-input {
+            display: flex;
+        }
+        #chat-input input {
+            height: 32px;
+        }
+        #query_btn {
+            padding: 0;
+            background: none;
+            border: none;
+        }
+        #query_icon {
+            width: 32px;
+            height: 32px;
+            outline: 1px solid purple;
+        }
+    </style>
+</head>
+<body>
+    <div id="chat-window">
+    </div>
+    <div id="chat-input">
+        <div>
+            <input id="query_input" type="text"/>
+        </div>
+        <button id="query_btn" type="button">
+            <img id="query_icon" src="assests/icon_search.svg" alt="🔍">
+        </button>
+    </div>
+
+    <script src="assests/jquery.min.js"></script>
+    <script>
+        $('document').ready(() => {
+            $('#query_btn').on('click', (e) => {
+                e.preventDefault();
+                let chatBubble = $('<div></div>');
+                chatBubble.text($('#query_input').val());
+                chatBubble.addClass('user-bubble');
+                $('#chat-window').append(chatBubble);
+            })
+        })
+    </script>
+</body>
+</html>

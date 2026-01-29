@@ -1,0 +1,19 @@
+Test Case: Product Search Feature
+Story ID: STORY-105
+Sprint: Sprint 24
+
+Preconditions:
+- Product database is populated
+- Search index is updated
+
+Test Steps:
+1. Click search bar
+2. Enter product name
+3. Press Enter or click search icon
+4. Review search results
+
+Expected Results:
+- Relevant products should appear
+- Results should be sorted by relevance
+- Filters should be available
+- No results message for invalid searches

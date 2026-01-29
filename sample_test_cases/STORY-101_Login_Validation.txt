@@ -1,0 +1,18 @@
+Test Case: User Login Validation
+Story ID: STORY-101
+Sprint: Sprint 23
+
+Preconditions:
+- User must have valid credentials
+- Application is accessible
+
+Test Steps:
+1. Navigate to login page
+2. Enter valid username
+3. Enter valid password
+4. Click Login button
+
+Expected Results:
+- User should be redirected to dashboard
+- Welcome message should display username
+- Session should be created
