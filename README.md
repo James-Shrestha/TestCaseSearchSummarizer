@@ -8,9 +8,14 @@
 
 ### Setup a virtual environment (recommended)
 
-Run the following code in the root directory
+Run the following code in the root directory of the project
 ```sh
 python -m venv venv
+```
+```sh
+.\venv\Scripts\activate
+
+# use command 'deactivate' to exit out of the virtual environment
 ```
 
 ### Install all dependencies
